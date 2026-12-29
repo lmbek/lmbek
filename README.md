@@ -4,7 +4,7 @@
 |  GOOS=linux GOARCH=amd64   |
 |  go build -o or_go_home .  |
 |____________________________|         - Lars Marcher Bek
- \O/   \O/   \O/   \O/   \O/           - Software Developer since 2005
+ \O/   \O/   \O/   \O/   \O/           - Specialising on Software Engineering since 2005
   |     |     |     |     |            - Gopher since 2021
  / \   / \   / \   / \   / \           - Married to Ida Marcher Bek
 ```
